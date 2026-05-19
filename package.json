@@ -1,0 +1,15 @@
+{
+  "name": "trapping-rain-water-algorithm-typescript",
+  "version": "1.0.0",
+  "description": "This is the classic Trapping Rain Water problem. The core principle of this problem is that the amount of water trapped above any specific bar is determined by the minimum of the highest bars to its left and right, minus its own height.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
